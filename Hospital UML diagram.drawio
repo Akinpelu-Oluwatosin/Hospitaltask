@@ -1,0 +1,56 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="j2u-PDzEqPbHtDckNM-8">
+    <mxGraphModel dx="872" dy="537" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="poNMxSr_E7CqbiUEXs7m-4" target="poNMxSr_E7CqbiUEXs7m-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-4" value="Classname" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="20" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-6" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; THE HOSPITAL" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="poNMxSr_E7CqbiUEXs7m-4">
+          <mxGeometry y="26" width="140" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="poNMxSr_E7CqbiUEXs7m-9" target="poNMxSr_E7CqbiUEXs7m-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="poNMxSr_E7CqbiUEXs7m-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-9" value="Main Method()&lt;div&gt;&lt;div&gt;doctors: ArrayList&amp;lt;Doctor&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;input: Scanner&amp;nbsp;&lt;/div&gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="288" y="130" width="110" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="poNMxSr_E7CqbiUEXs7m-14" target="poNMxSr_E7CqbiUEXs7m-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-14" value="registerDoctor(): void" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-16" value="name: String              |&#xa;| - department: String        |&#xa;| - specialty: String         |&#xa;| - isAvailable: boolean" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="410" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="poNMxSr_E7CqbiUEXs7m-22">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-22" value="registerPatient(): void" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="280" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="poNMxSr_E7CqbiUEXs7m-24" value="Name : String&lt;div&gt;Age : int&lt;/div&gt;&lt;div&gt;Gender : String&lt;/div&gt;&lt;div&gt;Contact : int&lt;/div&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="430" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
